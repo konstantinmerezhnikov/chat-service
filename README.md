@@ -1,2 +1,11 @@
 # chat-service
-Universal embeddable chat microservice written in Go. Provides REST, WebSocket and gRPC interfaces, plug-and-play architecture, pluggable storage backends, event system, and full integration toolkit for external systems.
+
+chat-service — это встраиваемый микросервис для организации чатов, разработанный на Go и предназначенный для интеграции в любые внешние системы. Сервис предоставляет унифицированные интерфейсы (REST, WebSocket, gRPC), поддерживает модульную архитектуру, настраиваемые backend-хранилища (PostgreSQL, Redis, MongoDB), события реального времени и расширяемую бизнес-логику через middleware.
+
+Основные возможности:
+- Создание приватных, групповых и системных чатов
+- Отправка и получение сообщений в real-time
+- Поддержка вложений (S3-совместимые хранилища)
+- Публикация событий (delivered, seen, typing)
+- Горизонтальное масштабирование в Kubernetes
+- Go SDK + OpenAPI + proto-файлы для интеграции
